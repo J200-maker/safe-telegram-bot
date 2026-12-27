@@ -1,24 +1,26 @@
-# safe-telegram-bot
+# Safe Telegram Bot
 
-A simple, safe Telegram bot built with python-telegram-bot.
+Simple Telegram bot. Main code, handlers and config separated. No token in code.
 
 ## Setup
+1. Create bot with BotFather, copy token.
+2. `python -m venv .venv`
+3. Activate venv.
+4. `pip install -r requirements.txt`
+5. Copy `.env.example` to `.env`, add token, or set environment variable `TELEGRAM_BOT_TOKEN`.
+6. Run: `python main.py`
 
-1. Create a bot with BotFather and copy its token.
-2. Copy `.env.example` to `.env` and set `TELEGRAM_BOT_TOKEN` to your token. Never commit your real token.
-3. Install dependencies:
+## Dependencies
+python-telegram-bot
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Structure
+main.py, handlers/commands.py, .env.example, requirements.txt
 
-4. Run the bot:
+## Tests
+`python -m unittest discover -s tests -v`
 
-   ```bash
-   python main.py
-   ```
+## Contributing
+See CONTRIBUTING.md. Never commit a real token or personal data.
 
-## Commands
-
-- `/start` - welcome message
-- `/help` - list available commands
+## License
+MIT - see LICENSE.
