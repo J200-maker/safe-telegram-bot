@@ -15,7 +15,7 @@ class HandlerTests(unittest.TestCase):
     def test_start_replies(self):
         update = make_update()
         asyncio.run(start(update, MagicMock()))
-        update.message.reply_text.assert_awaited_once_with("Hello! Bot is running.")
+        update.message.reply_text.assert_awaited_once_with("Hello! I am your Telegram bot. Send /help to see what I can do.")
 
     def test_help_lists_commands(self):
         update = make_update()
